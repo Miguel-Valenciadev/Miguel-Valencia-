@@ -1,0 +1,19 @@
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d0d14"/>
+      <stop offset="100%" stop-color="#1a1424"/>
+    </linearGradient>
+    <linearGradient id="mvGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7F3FBF"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)"/>
+  <rect x="8" y="8" width="496" height="496" rx="104" fill="none" stroke="#7F3FBF" stroke-opacity="0.25" stroke-width="3"/>
+
+  <text x="68" y="330" font-family="Fira Code, monospace" font-size="150" font-weight="600" fill="#2DD4BF" opacity="0.9">&lt;</text>
+  <text x="164" y="322" font-family="Fira Code, monospace" font-size="168" font-weight="700" fill="url(#mvGrad)">MV</text>
+  <text x="392" y="330" font-family="Fira Code, monospace" font-size="150" font-weight="600" fill="#2DD4BF" opacity="0.9">/&gt;</text>
+</svg>

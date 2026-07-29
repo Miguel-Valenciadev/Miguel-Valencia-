@@ -1,55 +1,43 @@
-export const skills = [
-  {
-    category: "Frontend",
-    items: [
-      "React",
-      "Vite",
-      "JavaScript",
-      "HTML5",
-      "CSS3"
-    ],
-  },
-  {
-    category: "Backend",
-    items: [
-      "Node.js",
-      "Express",
-      "CORS",
-      "Nodemon",
-      "dotenv"
-    ],
-  },
-  {
-    category: "Bases de datos",
-    items: [
-      "MySQL",
-      "MongoDB",
-      "MongoDB Atlas",
-      "SQL"
-    ],
-  },
-  {
-    category: "Datos y análisis",
-    items: [
-      "Power BI",
-      "Google Colab"
-    ],
-  },
-  {
-    category: "Despliegue",
-    items: [
-      "Railway",
-      "Render",
-      "GitHub Actions"
-    ],
-  },
-  {
-    category: "Herramientas y entornos",
-    items: [
-      "VS Code",
-      "Postman",
-      "Git",
-      "Microsoft 365"
-    ],
-  },
-];
+import { motion } from "framer-motion";
+import { skills } from "../data/portfolio";
+
+export default function Skills() {
+  return (
+    <section id="skills" className="py-24 px-8 md:px-20">
+      <div className="max-w-4xl mx-auto">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.6 }}
+          viewport={{ once: true }}
+        >
+          <p className="text-accent font-mono text-sm mb-2">02.</p>
+          <h2 className="text-3xl font-bold text-white mb-10">Habilidades</h2>
+
+          <div className="grid gap-8 md:grid-cols-3">
+            {skills.map((group) => (
+              <div
+                key={group.category}
+                className="bg-dark/80 p-6 rounded-xl border border-primary/20 shadow-[0_0_0_1px_rgba(255,255,255,0.02)]"
+              >
+                <p className="text-gray-500 uppercase text-xs tracking-[0.16em] mb-4">
+                  {group.category}
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {group.items.map((item) => (
+                    <span
+                      key={item}
+                      className="px-3 py-1 bg-card text-gray-300 rounded-full text-sm border border-primary/10"
+                    >
+                      {item}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            ))}
+          </div>
+        </motion.div>
+      </div>
+    </section>
+  );
+}
