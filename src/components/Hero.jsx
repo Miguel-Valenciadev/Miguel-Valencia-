@@ -41,7 +41,7 @@ export default function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.6 }}
           >
-            Estudiante de Ingeniería Informática · Full Stack en formación
+            Estudiante de Ingeniería Informática · Full Stack & QA
           </motion.h2>
 
           <motion.p
@@ -50,7 +50,7 @@ export default function Hero() {
             animate={{ opacity: 1 }}
             transition={{ delay: 0.8 }}
           >
-            Me encanta crear productos digitales con buena experiencia, código claro y una base sólida en desarrollo web. Actualmente estudio en la IUE y estoy construyendo mi camino en React, Node.js y diseño de interfaces. 
+            Me apasiona la ingeniería de software: creo productos web con React y Node.js, y cuido la calidad con TDD, SonarQube y pruebas automatizadas.
             <br />
             <span className="text-primary">Siempre aprendiendo, siempre creando.</span>
           </motion.p>

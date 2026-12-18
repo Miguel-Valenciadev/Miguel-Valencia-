@@ -28,7 +28,7 @@ export default function Projects() {
                 transition={{ delay: i * 0.15, duration: 0.5 }}
                 viewport={{ once: true }}
               >
-                <div className="flex justify-between items-start mb-3">
+                <div className="flex flex-col gap-3 mb-3 sm:flex-row sm:justify-between sm:items-start">
                   <div className="flex items-center gap-3">
                     {project.featured && (
                       <span className="text-xs font-mono text-primary border border-primary/30 px-2 py-0.5 rounded">
@@ -39,14 +39,19 @@ export default function Projects() {
                       {project.name}
                     </h3>
                   </div>
-                  <a
-                    href={project.github}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="text-gray-500 hover:text-accent transition-colors duration-200 font-mono text-sm"
-                  >
-                    GitHub →
-                  </a>
+                  <div className="flex flex-wrap justify-start gap-x-4 gap-y-2 sm:justify-end">
+                    {project.links.map((link) => (
+                      <a
+                        key={link.label}
+                        href={link.url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="text-gray-500 hover:text-accent transition-colors duration-200 font-mono text-sm"
+                      >
+                        {link.label} →
+                      </a>
+                    ))}
+                  </div>
                 </div>
 
                 <p className="text-gray-400 text-sm leading-relaxed mb-4">

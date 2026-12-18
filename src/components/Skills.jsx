@@ -33,6 +33,11 @@ export default function Skills() {
                     </span>
                   ))}
                 </div>
+                {group.description && (
+                  <p className="text-gray-400 text-sm leading-relaxed mt-4">
+                    {group.description}
+                  </p>
+                )}
               </div>
             ))}
           </div>

@@ -21,10 +21,10 @@ export default function About() {
             <div className="space-y-4 text-gray-400 leading-relaxed">
               <p>{info.about}</p>
               <p>
-                Actualmente estoy enfocado en desarrollar habilidades reales para crear productos completos, desde el frontend hasta la lógica del backend. Me interesa trabajar con tecnologías modernas y aportar soluciones simples pero bien pensadas.
+                Actualmente desarrollo CyberScore y aplico TDD, análisis estático con SonarQube y pruebas de aceptación automatizadas con Serenity BDD, Cucumber y Gherkin.
               </p>
               <p>
-                He trabajado con proyectos que combinan React, Node.js, bases de datos y diseño de interfaces, y estoy en búsqueda de una oportunidad para crecer en un entorno profesional y aportar con disciplina, creatividad y compromiso.
+                Sigo aprendiendo sobre arquitectura y calidad de software, SDD y buenas prácticas backend. Estoy abierto a colaborar en proyectos de desarrollo web full-stack.
               </p>
 
               <div className="grid gap-3 md:grid-cols-2 bg-dark/80 p-6 rounded-xl border border-primary/20 text-sm shadow-[0_0_0_1px_rgba(255,255,255,0.02)]">
@@ -42,7 +42,7 @@ export default function About() {
                 </div>
                 <div>
                   <p className="text-gray-500 uppercase text-xs tracking-[0.16em]">Estado</p>
-                  <p className="text-accent">Disponible para prácticas</p>
+                  <p className="text-accent">Abierto a colaborar</p>
                 </div>
               </div>
             </div>
